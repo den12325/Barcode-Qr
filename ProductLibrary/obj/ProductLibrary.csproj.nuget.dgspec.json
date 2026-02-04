@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\ProductLibrary\\ProductLibrary.csproj": {}
+    "F:\\Git\\Barcode-Qr\\ProductLibrary\\ProductLibrary.csproj": {}
   },
   "projects": {
-    "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\BarcodeLibrary.csproj": {
+    "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\BarcodeLibrary.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\BarcodeLibrary.csproj",
+        "projectUniqueName": "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\BarcodeLibrary.csproj",
         "projectName": "BarcodeLibrary",
-        "projectPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\BarcodeLibrary.csproj",
+        "projectPath": "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\BarcodeLibrary.csproj",
         "packagesPath": "C:\\Users\\den12\\.nuget\\packages\\",
-        "outputPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\obj\\",
+        "outputPath": "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -69,14 +69,14 @@
         }
       }
     },
-    "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\ProductLibrary\\ProductLibrary.csproj": {
+    "F:\\Git\\Barcode-Qr\\ProductLibrary\\ProductLibrary.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\ProductLibrary\\ProductLibrary.csproj",
+        "projectUniqueName": "F:\\Git\\Barcode-Qr\\ProductLibrary\\ProductLibrary.csproj",
         "projectName": "ProductLibrary",
-        "projectPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\ProductLibrary\\ProductLibrary.csproj",
+        "projectPath": "F:\\Git\\Barcode-Qr\\ProductLibrary\\ProductLibrary.csproj",
         "packagesPath": "C:\\Users\\den12\\.nuget\\packages\\",
-        "outputPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\ProductLibrary\\obj\\",
+        "outputPath": "F:\\Git\\Barcode-Qr\\ProductLibrary\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -97,8 +97,8 @@
           "net6.0": {
             "targetAlias": "net6.0",
             "projectReferences": {
-              "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\BarcodeLibrary.csproj": {
-                "projectPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\BarcodeLibrary.csproj"
+              "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\BarcodeLibrary.csproj": {
+                "projectPath": "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\BarcodeLibrary.csproj"
               }
             }
           }

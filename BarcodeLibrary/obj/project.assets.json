@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\BarcodeLibrary.csproj",
+      "projectUniqueName": "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\BarcodeLibrary.csproj",
       "projectName": "BarcodeLibrary",
-      "projectPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\BarcodeLibrary.csproj",
+      "projectPath": "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\BarcodeLibrary.csproj",
       "packagesPath": "C:\\Users\\den12\\.nuget\\packages\\",
-      "outputPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\BarcodeLibrary\\obj\\",
+      "outputPath": "F:\\Git\\Barcode-Qr\\BarcodeLibrary\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -31,3 +31,15 @@ F:\desktop\Учёба\3курс\C#\Лаба\BarcodeLibrary\obj\Debug\net6.0\Barc
 F:\desktop\Учёба\3курс\C#\Лаба\BarcodeLibrary\obj\Debug\net6.0\refint\BarcodeLibrary.dll
 F:\desktop\Учёба\3курс\C#\Лаба\BarcodeLibrary\obj\Debug\net6.0\BarcodeLibrary.pdb
 F:\desktop\Учёба\3курс\C#\Лаба\BarcodeLibrary\obj\Debug\net6.0\ref\BarcodeLibrary.dll
+F:\Git\Barcode-Qr\BarcodeLibrary\bin\Debug\net6.0\BarcodeLibrary.deps.json
+F:\Git\Barcode-Qr\BarcodeLibrary\bin\Debug\net6.0\BarcodeLibrary.dll
+F:\Git\Barcode-Qr\BarcodeLibrary\bin\Debug\net6.0\BarcodeLibrary.pdb
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\BarcodeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\BarcodeLibrary.AssemblyInfoInputs.cache
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\BarcodeLibrary.AssemblyInfo.cs
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\BarcodeLibrary.csproj.CoreCompileInputs.cache
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\BarcodeLibrary.sourcelink.json
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\BarcodeLibrary.dll
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\refint\BarcodeLibrary.dll
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\BarcodeLibrary.pdb
+F:\Git\Barcode-Qr\BarcodeLibrary\obj\Debug\net6.0\ref\BarcodeLibrary.dll

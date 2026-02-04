@@ -69,11 +69,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\LBarcode\\Main.csproj",
+      "projectUniqueName": "F:\\Git\\Barcode-Qr\\LBarcode\\Main.csproj",
       "projectName": "Main",
-      "projectPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\LBarcode\\Main.csproj",
+      "projectPath": "F:\\Git\\Barcode-Qr\\LBarcode\\Main.csproj",
       "packagesPath": "C:\\Users\\den12\\.nuget\\packages\\",
-      "outputPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\LBarcode\\obj\\",
+      "outputPath": "F:\\Git\\Barcode-Qr\\LBarcode\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -94,8 +94,8 @@
         "net6.0": {
           "targetAlias": "net6.0",
           "projectReferences": {
-            "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\ShowCase\\ShowCase.csproj": {
-              "projectPath": "F:\\desktop\\Учёба\\3курс\\C#\\Лаба\\ShowCase\\ShowCase.csproj"
+            "F:\\Git\\Barcode-Qr\\ShowCase\\ShowCase.csproj": {
+              "projectPath": "F:\\Git\\Barcode-Qr\\ShowCase\\ShowCase.csproj"
             }
           }
         }

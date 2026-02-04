@@ -1,52 +1,12 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\desktop\\\u0423\u0447\u0451\u0431\u0430\\3\u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u0430\\LBarcode\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{184CAF57-6157-4598-AC0D-17786E391401}|Main.csproj|f:\\desktop\\\u0443\u0447\u0451\u0431\u0430\\3\u043A\u0443\u0440\u0441\\c#\\\u043B\u0430\u0431\u0430\\lbarcode\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{184CAF57-6157-4598-AC0D-17786E391401}|Main.csproj|solutionrelative:test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8555850C-09F7-4640-92D5-A973AAF37E0A}|..\\ShowCase\\ShowCase.csproj|f:\\desktop\\\u0443\u0447\u0451\u0431\u0430\\3\u043A\u0443\u0440\u0441\\c#\\\u043B\u0430\u0431\u0430\\showcase\\productcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "WorkspaceRootPath": "F:\\Git\\Barcode-Qr\\LBarcode\\",
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Test.cs",
-              "DocumentMoniker": "F:\\desktop\\\u0423\u0447\u0451\u0431\u0430\\3\u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u0430\\LBarcode\\Test.cs",
-              "RelativeDocumentMoniker": "Test.cs",
-              "ToolTip": "F:\\desktop\\\u0423\u0447\u0451\u0431\u0430\\3\u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u0430\\LBarcode\\Test.cs",
-              "RelativeToolTip": "Test.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-12T11:50:11.057Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProductCase.cs",
-              "DocumentMoniker": "F:\\desktop\\\u0423\u0447\u0451\u0431\u0430\\3\u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u0430\\ShowCase\\ProductCase.cs",
-              "RelativeDocumentMoniker": "..\\ShowCase\\ProductCase.cs",
-              "ToolTip": "F:\\desktop\\\u0423\u0447\u0451\u0431\u0430\\3\u043A\u0443\u0440\u0441\\C#\\\u041B\u0430\u0431\u0430\\ShowCase\\ProductCase.cs",
-              "RelativeToolTip": "..\\ShowCase\\ProductCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-12T10:01:13.362Z"
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }
